@@ -1,0 +1,11 @@
+meu-projeto/
+├── .gitignore
+├── README.md
+├── LICENSE
+├── src/
+│   ├── main.py
+│   └── __init__.py
+├── tests/
+│   └── test_main.py
+├── requirements.txt
+└── .env.example
